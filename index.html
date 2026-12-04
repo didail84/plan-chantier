@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}[hidden]{display:none!important}img{max-width:100%}</style>
+<link rel="stylesheet" href="lib/socle/socle.css">
 </head>
 <body>
 <script>window.SOCLE_CONFIG = { nouveautes: ["Rendu proche de la photo : ciel réel, ombres douces, matières en relief, eau réfléchissante", "Arbres en vraies feuilles et herbe en brins", "Qualité « Photo » : l’image s’affine quand vous lâchez la souris", "Plus > Rendu photo : images 4K, 8K et affiches calculées en plusieurs passes", "Flou d’arrière-plan pour les vues rapprochées"] };</script>
-<script src="lib/socle.js" data-app="Plan Chantier" data-version="3.3.0" data-icone="📐"></script>
 <title>Plan Chantier</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -4151,7 +4151,7 @@ textarea.dump{width:100%;min-height:200px;font:12px var(--f-mono);border:1px sol
    Plan Chantier — noyau : utilitaires, géométrie, bibliothèque
    Unités : mètres. Axe Y vers le bas (nord en haut du plan).
    ========================================================== */
-const APP_VERSION = '3.3.0';
+const APP_VERSION = '3.4.0';
 const $ = s => document.querySelector(s);
 const uid = () => 'o' + Math.random().toString(36).slice(2, 10);
 const clone = o => JSON.parse(JSON.stringify(o));
@@ -8474,5 +8474,7 @@ window.addEventListener('beforeunload', autosave);
 })();
 
 </script>
+<script src="lib/socle/socle.js"></script>
+<script src="lib/socle/hote-plan-chantier.js"></script>
 </body>
 </html>

@@ -4,16 +4,17 @@ Suite **Chantier**. Dépôt : `didail84/plan-chantier`.
 
 ## État au 4 décembre 2026
 
-- Version mise en ligne : **3.3.0**, telle que livrée par Didier (code du kit d’installation, sans modification).
+- Version : **3.4.0** (3.3.0 = version livrée par Didier, premier envoi).
 - Ce que fait le logiciel : Logiciel de dessin pour tous les chantiers du secteur (phyto, bassins, aménagements, bois), vue 3D, PDF.
-- Technique : Page HTML seule (index.html + lib/) ouverte en fenêtre Chrome/Edge par les lanceurs de kit/windows et kit/mac ; contient l’ancien socle 1.0 (lib/socle.js).
+- Technique : Page HTML seule (index.html + lib/) ouverte en fenêtre Chrome/Edge par les lanceurs de kit/windows et kit/mac ; socle 2.0 dans `lib/socle/` ; kits fabriqués par `tools/fabriquer-kits.sh`.
 
 ## Reste à faire
 
-- Remplacer lib/socle.js (socle 1.0) par le socle 2.0.
 - En faire une application Electron comme les autres (installateurs automatiques) ou garder les lanceurs.
-- Banc d’essai et contrôle qualité.
+- Banc d’essai des calculs (métrés, coupes) : aujourd’hui GitHub vérifie le socle.
 
 ## Historique
+
+- 2026-12-04 — **3.4.0** : socle 1.0 remplacé par le socle 2.0 (barre d’état, Ctrl+K, base commune, assistant, profils, verrouillage, sauvegardes du navigateur, Réglages communs, plantages) ; kits Mac et Windows fabriqués et joints automatiquement à chaque release.
 
 - 2026-12-04 : première mise en ligne du code sur GitHub.

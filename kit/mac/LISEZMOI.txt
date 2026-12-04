@@ -1,4 +1,4 @@
-PLAN CHANTIER 3.3 - logiciel de dessin pour les chantiers
+PLAN CHANTIER 3.4 - logiciel de dessin pour les chantiers
 La Compagnie des Forestiers - secteur Ressource en eau
 
 INSTALLATION
@@ -104,6 +104,12 @@ NOUVEAUTÉS (version 3.2) - la vue 3D comme dans l'Atelier Bois
 - Image haute définition (Plus > Image HD) : Full HD, 4K, 8K, affiche A3 300 dpi, affiche A1 150 ou 300 dpi.
 - Qualité automatique : si la 3D rame, le logiciel passe tout seul en « Économe ».
   Sur le MacBook Pro 2011, choisissez directement Plus > Qualité > « Économe ».
+
+NOUVEAUTÉS (version 3.4) - socle commun
+- Barre d’état en bas : enregistré, en ligne, profil, notifications, assistant.
+- Ctrl+K : recherche dans les boutons du logiciel et la base commune (clients et chantiers partagés avec les autres logiciels).
+- Ctrl+, : Réglages communs (sauvegardes, profils, code de verrouillage, taille du texte, contraste, lecture à voix haute, mode démo).
+- Ctrl+/ : tous les raccourcis. Rapports de plantage avec signalement en un clic.
 
 NOUVEAUTÉS (version 3.3) - rendu 3D proche de la photo
 - Menu Plus > Qualité :

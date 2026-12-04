@@ -1,0 +1,34 @@
+# Contrôle qualité à chaque modification, et kits d'installation joints à chaque release.
+name: Contrôle qualité et kits
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  qualite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Banc d'essai du socle
+        run: node tests/banc-socle.js
+  kits:
+    needs: qualite
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fabriquer les kits Mac et Windows
+        run: bash tools/fabriquer-kits.sh
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.release.tag_name }}
+          files: dist/*.zip
