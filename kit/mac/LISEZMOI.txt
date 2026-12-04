@@ -1,0 +1,121 @@
+PLAN CHANTIER 3.3 - logiciel de dessin pour les chantiers
+La Compagnie des Forestiers - secteur Ressource en eau
+
+INSTALLATION
+Mac (macOS 12 ou plus récent) : fichier PlanChantier-installation-Mac.zip
+  1. Double-cliquez sur PlanChantier-installation-Mac.zip : le dossier « PlanChantier-Mac » apparaît.
+  2. Dans ce dossier, clic droit (ou ctrl + clic) sur « Installer_Mac » > Ouvrir > Ouvrir.
+     (macOS demande cette confirmation la première fois, car le logiciel ne vient pas de l'App Store.)
+  3. Plan Chantier est copié dans le dossier Applications, un raccourci apparaît sur le Bureau,
+     et le logiciel s'ouvre. Vos plans déjà enregistrés sont conservés.
+  Autre façon : glissez « Plan Chantier » (l'icône verte) dans le dossier Applications,
+  puis la première fois clic droit sur l'icône > Ouvrir > Ouvrir.
+  Le logiciel s'ouvre dans sa propre fenêtre avec Google Chrome s'il est installé, sinon avec Safari.
+
+Windows 10 / 11 : fichier PlanChantier-installation-Windows.zip
+  1. Décompressez le zip (clic droit > Extraire tout).
+  2. Double-cliquez sur « Installer_Windows ».
+     Si Windows affiche « Windows a protégé votre ordinateur » : Informations complémentaires > Exécuter quand même.
+  3. Un raccourci « Plan Chantier » apparaît sur le Bureau. Il ouvre le logiciel dans sa propre fenêtre (Edge).
+
+Sans installer (Windows) : double-cliquez sur « lancer-windows ».
+
+ENREGISTREMENT
+- Le plan en cours est sauvegardé automatiquement dans le navigateur.
+- « Enregistrer » crée un fichier .plan dans le dossier Téléchargements : c'est votre sauvegarde à garder,
+  à copier sur une clé USB ou à envoyer à un collègue. « Ouvrir » le recharge.
+- Exports : PDF (plan à l'échelle + cartouche + légende + coupes + métré), DXF (AutoCAD, DraftSight, QCAD),
+  image PNG, métré CSV pour Excel.
+
+PRISE EN MAIN EN 2 MINUTES
+- Choisissez le type de chantier en haut de la bibliothèque (phyto, bassin, aménagement, bois).
+- Cliquez un objet de la bibliothèque, puis cliquez sur le plan.
+  Lignes et réseaux : cliquez les points, double-clic pour finir. Tapez une longueur (ex. 4,5) puis Entrée.
+  Rectangles : glissez, ou double-clic pour la taille par défaut, ou tapez 4x3 puis Entrée.
+- Cliquez un objet posé pour régler ses dimensions et ses caractéristiques à droite.
+  Le métré et les coupes types (filtre, bassin, tranchée, gabion, terrasse) se recalculent seuls.
+- Onglet Fond : importez une photo aérienne, un cadastre ou un PDF de géomètre, puis calez-le avec 2 points.
+- Onglet Page : cartouche, format A3/A4, échelle, export PDF.
+
+Le premier lancement télécharge les polices d'écriture si internet est disponible ;
+le logiciel fonctionne ensuite hors connexion (polices de remplacement si besoin).
+
+NOUVEAUTÉS (version 2)
+- Outils de dessin : décaler, ajuster (J), prolonger (E), congé, chanfrein, copie en série,
+  symétrie, rotation, échelle, groupes, blocs (« Mes blocs »), motifs de hachure.
+- Accroches : extrémité, milieu, centre, intersection, perpendiculaire, tangente, prolongement.
+- Onglet Études : modèle de terrain et courbes de niveau, import du relevé du géomètre (CSV/TXT),
+  déblais/remblais, profils du terrain, tableau d'implantation (repères R1/R2), contrôle des réseaux,
+  arrosage par secteurs, base de végétaux et croissance, suivi de chantier (photos, récolement).
+- Onglet Fond : photo aérienne, Plan IGN et cadastre chargés directement par adresse ou parcelle
+  (version installée, connexion internet nécessaire au chargement).
+- Onglet Page : indices de révision, vues de détail, PDF de récolement, PDF de présentation client.
+- Vue 3D : rendu réaliste, ombres selon la date et l'heure, visite à pied, vidéo, vues enregistrées.
+- Photos iPhone : réglez Réglages > Appareil photo > Formats sur « Le plus compatible » (JPEG)
+  pour que la position GPS soit lue.
+
+NOUVEAUTÉS (version 3)
+- Vue 3D au niveau d'un logiciel de bureau d'études :
+  lumière photo, textures de matières (essences de bois et finitions, béton, fonte, galva, PVC,
+  gabion, galets, graviers, sable, terre, bâche EPDM, eau, gazon).
+  4 styles : Réaliste, Maquette blanche, Technique, Croquis.
+  Clic sur un objet : sa fiche, avec « Centrer » et « Voir sur le plan ».
+  Coupe dynamique (nord-sud, est-ouest, horizontale ou suivant un trait A-A) avec la tranche de terre pleine.
+  Mesurer en 3D, vues animées (avant, arrière, gauche, droite, dessus, dessous), vue « À plat », mode présentation.
+  Image HD (×2 à ×4) sur décor, fond blanc ou fond transparent.
+  Menu « Plus » > Qualité : Auto, Économe, Haute, Max.
+  Sur le MacBook Pro 2011, choisissez « Économe ».
+- Modèles détaillés : coudes, tranchée, lit de sable, grillage avertisseur, regards avec rehausses,
+  caniveau et grille fonte, drains crépinés, cheminées d'aération, rampe d'alimentation, ancrage de la bâche,
+  touffes de roseaux, plis de la bâche, paliers et galets des bassins, gabions grillagés,
+  bois en vraies sections avec vis et platines, silhouettes de végétaux par essence (aspect d'hiver pour les caducs),
+  personnages et véhicule (option).
+- Plan 2D :
+  charte de traits (bouton « Charte »), hachures normalisées avec légende, niveaux NGF (bouton « Niveaux »),
+  cotes en chaîne et cumulées (outil K), étiquettes sans chevauchement,
+  repères en bulles avec nomenclature (bouton « Repères »).
+  Vraies coupes A-A (outil X) avec hauteurs ×1, ×2 ou ×4.
+- Onglet Page : formats A3, A2, A1 et « Planche complète »
+  (plan masse + vue axonométrique + coupes A-A + légende + hachures + nomenclature + cartouche avec votre logo).
+- DXF enrichi : types de traits, hachures, niveaux, repères, coupes A-A sur calques séparés.
+
+NOUVEAUTÉS (version 3.2) - la vue 3D comme dans l'Atelier Bois
+- Cube d'orientation en bas à droite : cliquez une face, une arête ou un coin pour s'y placer ;
+  flèches ⟲ ⟳ pour tourner de 90°, ⌂ pour la vue 3/4.
+- Rotation libre sur 360° (y compris par-dessous), zoom vers l'endroit pointé par la souris,
+  double-clic sur un point pour en faire le centre de rotation.
+  Clavier : flèches pour tourner, + et - pour zoomer.
+- Manipulation directe : cliquez un objet en 3D, puis glissez-le pour le déplacer,
+  tournez l'anneau orange pour le faire pivoter (Maj : au degré près),
+  montez-le avec la flèche verte (éléments de décor). Le plan 2D suit.
+  Touches : flèches = déplacer de 10 cm (Maj : 1 m), R = pivoter de 90°, Suppr = supprimer, Ctrl+Z = annuler.
+- Bouton « Décor » : plus de 100 éléments à poser d'un clic sur le terrain
+  personnages (ouvrier casqué, à la pelle, géomètre, jardinier, pêcheur, enfants, couple...),
+  animaux (chien, chat, cheval, âne, vache, mouton, chèvre, poules, canards, cygne, héron,
+  poissons, grenouille, tortues), 32 arbres et végétaux (chêne, platane, olivier, pin parasol,
+  cyprès, palmier, fruitiers, haie, lavande, roseaux, nénuphars...), mobilier (banc, table,
+  parasol, pergola, cabane, lampadaire, portail, jeux, fontaine, barque, rochers),
+  matériel de chantier (panneau, barrière, cônes, tas de gravier, big bag, palette)
+  et véhicules (voiture, utilitaire, camion benne, mini-pelle, chargeuse, tracteur, brouette).
+  Ils sont aussi dans la bibliothèque, catégorie « Décor 3D », et sur le calque « Décor 3D ».
+  Les animaux d'eau et les nénuphars se posent sur l'eau des bassins.
+- Bouton « Ambiance » : ciel dégagé, nuageux ou coucher de soleil, horizon de collines et de forêt,
+  brume, vent dans les végétaux et eau qui ondule, saison des végétaux (printemps, été, automne, hiver).
+- Image haute définition (Plus > Image HD) : Full HD, 4K, 8K, affiche A3 300 dpi, affiche A1 150 ou 300 dpi.
+- Qualité automatique : si la 3D rame, le logiciel passe tout seul en « Économe ».
+  Sur le MacBook Pro 2011, choisissez directement Plus > Qualité > « Économe ».
+
+NOUVEAUTÉS (version 3.3) - rendu 3D proche de la photo
+- Menu Plus > Qualité :
+  « Économe » pour les anciens ordinateurs (comme avant),
+  « Haute » : ciel réel, ombres douces, matières en relief, eau réfléchissante, feuillage et herbe détaillés,
+  « Photo » : le plus réaliste ; quand vous lâchez la souris, l'image s'affine toute seule en quelques secondes.
+- Ciel calculé selon la position du soleil (couleurs justes du matin au coucher), qui éclaire et se reflète sur les matières.
+- Ombrage des recoins, halo léger sur les zones claires, coins légèrement assombris, comme une photo.
+- Eau : reflets du ciel et des berges, vaguelettes, reflet du soleil, transparence au bord (on voit les poissons).
+- Arbres et haies faits de milliers de feuilles, herbe en vrais brins avec quelques fleurs des champs.
+- Voitures vernies, jantes détaillées, pelage des animaux, visages et ceintures des personnages.
+- Menu Plus > « Rendu photo (image) » : image calculée en plusieurs passes (contours lisses, ombres douces),
+  en Full HD, 4K, 8K ou affiche A3 / A1. Comptez de quelques secondes à quelques minutes selon la taille.
+- Ambiance > « Flou d'arrière-plan » pour les vues rapprochées.
+- Sur le MacBook Pro 2011 : gardez « Économe » pour travailler ; essayez « Haute » seulement pour une image.

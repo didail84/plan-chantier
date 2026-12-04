@@ -1,0 +1,11 @@
+#!/bin/bash
+# Lanceur de l'application Plan Chantier (Mac)
+DIR="$(cd "$(dirname "$0")/../Resources/app" && pwd)"
+URL="file://${DIR// /%20}/index.html"
+for B in "Google Chrome" "Microsoft Edge" "Brave Browser" "Chromium"; do
+  if open -Ra "$B" >/dev/null 2>&1; then
+    open -na "$B" --args --app="$URL" --window-size=1440,900
+    exit 0
+  fi
+done
+open -a Safari "$DIR/index.html" 2>/dev/null || open "$DIR/index.html"
