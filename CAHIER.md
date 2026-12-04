@@ -15,6 +15,8 @@ Suite **Chantier**. Dépôt : `didail84/plan-chantier`.
 
 ## Historique
 
+- 2026-12-04 — banc d'essai des métrés `tests/banc-calculs.js` (41 cas, noyau pris tel quel dans index.html) : filtre planté vertical, canalisation, bassin, terrasse bois, gabions, épandage DTU 64.1, surface en L, haie calculés à la main ; volumes refaits par découpage en tranches ; cohérence (rotation, talus vertical, étanchéité argile, toute la bibliothèque). Lancé avant la fabrication des kits.
+
 - 2026-12-04 — **3.4.0** : socle 1.0 remplacé par le socle 2.0 (barre d’état, Ctrl+K, base commune, assistant, profils, verrouillage, sauvegardes du navigateur, Réglages communs, plantages) ; kits Mac et Windows fabriqués et joints automatiquement à chaque release.
 
 - 2026-12-04 : première mise en ligne du code sur GitHub.

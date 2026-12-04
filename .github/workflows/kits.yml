@@ -20,6 +20,8 @@ jobs:
         with: {node-version: 22}
       - name: Banc d'essai du socle
         run: node tests/banc-socle.js
+      - name: Banc d'essai des métrés (un seul cas faux bloque les kits)
+        run: node tests/banc-calculs.js
   kits:
     needs: qualite
     if: github.event_name == 'release'
