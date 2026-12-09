@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fabriquer les kits Mac et Windows
         run: bash tools/fabriquer-kits.sh
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           name: Plan Chantier ${{ github.event.release.tag_name || inputs.tag || github.ref_name }}
           body_path: NOTES-VERSION.md
