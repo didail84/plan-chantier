@@ -1,0 +1,20 @@
+{
+  "logiciel": "Plan Chantier",
+  "page": "index.html",
+  "bancs": [
+    "node tests/banc-calculs.js"
+  ],
+  "mutation": {
+    "fichiers": [
+      "index.html"
+    ],
+    "zone": {
+      "debut": "const APP_VERSION = '",
+      "fin": "function metreOf(o)"
+    },
+    "commande": "node tests/banc-calculs.js",
+    "mutants": 30,
+    "seuil": 0.2,
+    "objectif": 0.7
+  }
+}
