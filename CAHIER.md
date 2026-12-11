@@ -22,3 +22,6 @@ Suite **Chantier**. Dépôt : `didail84/plan-chantier`.
 - 2026-12-04 — **3.4.0** : socle 1.0 remplacé par le socle 2.0 (barre d’état, Ctrl+K, base commune, assistant, profils, verrouillage, sauvegardes du navigateur, Réglages communs, plantages) ; kits Mac et Windows fabriqués et joints automatiquement à chaque release.
 
 - 2026-12-04 : première mise en ligne du code sur GitHub.
+
+## Propriété (2026-12-11)
+- Mention « © DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite. » en bas de la fenêtre (barre d'état) et dans « À propos » — socle 3.2.0 pour les logiciels JavaScript, étiquette permanente de la barre d'état pour les logiciels Python. Licence : tous droits réservés (fichier `LICENSE`, `"license": "UNLICENSED"`), validé par Didier le 11/12/2026.
