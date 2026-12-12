@@ -15,6 +15,8 @@ Suite **Chantier**. Dépôt : `didail84/plan-chantier`.
 
 ## Historique
 
+- 2026-12-12 — **3.6.0** : socle 3.3.0 « Partager » (envoyer par WhatsApp ou mail avec PDF de l’écran, contacts communs, impression avec en-tête et mention ©, numérisation scanner / caméra / photo en PDF, documents et photos par dossier, plans IndexedDB dans les sauvegardes communes).
+
 - 2026-12-05 — **3.5.0** : socle 3.0.0 « Le Carrefour » (réglages communs, registre et lancement des logiciels, Ctrl+Maj+K, rangement de la fenêtre, panneaux redimensionnables, dispositions, mode chantier, presse-papiers chantier, envois entre logiciels, Quoi de neuf, Prochainement, Mon idée, astuces, santé).
 
 - 2026-12-04 — banc d'essai des métrés `tests/banc-calculs.js` (41 cas, noyau pris tel quel dans index.html) : filtre planté vertical, canalisation, bassin, terrasse bois, gabions, épandage DTU 64.1, surface en L, haie calculés à la main ; volumes refaits par découpage en tranches ; cohérence (rotation, talus vertical, étanchéité argile, toute la bibliothèque). Lancé avant la fabrication des kits.
