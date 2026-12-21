@@ -6,6 +6,10 @@
 - Documents et photos (📎, Ctrl+Maj+J) : pièces jointes rangées par dossier ; Numériser avec le scanner de l’ordinateur, la caméra ou une photo — recadrée, contrastée, plusieurs pages réunies en un seul PDF.
 - Les plans gardés automatiquement font maintenant partie des sauvegardes communes (et de la copie sur clé USB ou NAS du Carrefour).
 
+### Installer sur Windows
+- Nouveau : un vrai installateur **PlanChantier-Installation-Windows.exe** (double-clic, sans droits administrateur). Il installe au même endroit que l’ancien kit : vos plans sont conservés. Raccourci sur le Bureau et dans le menu Démarrer, désinstallation par Paramètres › Applications.
+- Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » : cliquez « Informations complémentaires » puis « Exécuter quand même ».
+
 ### Propriété
 - © DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite (en bas de la fenêtre, dans « À propos » et en pied de chaque impression).
 
